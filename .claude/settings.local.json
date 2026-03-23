@@ -1,0 +1,33 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:8001/docs)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3000)",
+      "Bash(netstat -aon)",
+      "Bash(findstr \":3000 \\\\|:8001 \")",
+      "Bash(cmd /c \"start /B uv run python main.py > ../server.log 2>&1\")",
+      "Bash(findstr \":8001 \")",
+      "Bash(powershell -Command \"Start-Process -NoNewWindow -FilePath 'uv' -ArgumentList 'run','python','main.py' -WorkingDirectory 'C:\\\\Genlite Repos\\\\Test Claude\\\\server' -RedirectStandardOutput 'C:\\\\Genlite Repos\\\\Test Claude\\\\server.log' -RedirectStandardError 'C:\\\\Genlite Repos\\\\Test Claude\\\\server_err.log'\")",
+      "Bash(uv --version)",
+      "Bash(dir:*)",
+      "Bash(powershell -Command \"try { $r = Invoke-WebRequest -Uri 'http://localhost:8001/docs' -UseBasicParsing -TimeoutSec 3; Write-Host $r.StatusCode } catch { Write-Host 'FAIL' }\")",
+      "Bash(uv run:*)",
+      "Bash(npm run:*)",
+      "Bash(start:*)",
+      "Bash(\"C:/Genlite Repos/Test Claude/test_output.txt\")",
+      "Read(//c//**)",
+      "Bash(curl -s http://localhost:8001/)",
+      "Bash(echo \"exit: $?\")",
+      "Bash(cmd.exe /c \"where uv > C:\\\\Users\\\\jacob.mathews\\\\AppData\\\\Local\\\\Temp\\\\uv_location.txt 2>&1\")",
+      "Bash(cmd /c \"cd /d \\\\\"C:\\\\Genlite Repos\\\\Test Claude\\\\server\\\\\" && uv run python -c \\\\\"print\\('hello'\\)\\\\\"\" 2>&1)",
+      "Bash(powershell -Command \"& where.exe uv | Out-File -FilePath 'C:\\\\Genlite Repos\\\\Test Claude\\\\test_output.txt' -Encoding utf8\")",
+      "Bash(claude mcp:*)",
+      "Bash(python:*)",
+      "Bash(findstr \"LISTENING\")",
+      "Bash(cmd /c \"cd /d \\\\\"C:\\\\Genlite Repos\\\\Test Claude\\\\server\\\\\" && start /B uv run python main.py > ..\\\\server.log 2>&1\")",
+      "Bash(cmd /c \"cd /d \\\\\"C:\\\\Genlite Repos\\\\Test Claude\\\\client\\\\\" && start /B npm run dev > ..\\\\client.log 2>&1\")",
+      "Bash(cmd /c \"netstat -aon | findstr \"\":3000 \\\\|:8001 \"\"\")"
+    ]
+  }
+}
